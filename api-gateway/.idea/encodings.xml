@@ -11,6 +11,8 @@
     <file url="file://$PROJECT_DIR$/api-gateway-auth-sdk/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/auth-sdk-starter/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/auth-sdk-starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
   </component>

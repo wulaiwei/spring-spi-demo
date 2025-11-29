@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>api-gateway-auth-sdk</module>
+        <module>gateway</module>
     </modules>
 
     <properties>
