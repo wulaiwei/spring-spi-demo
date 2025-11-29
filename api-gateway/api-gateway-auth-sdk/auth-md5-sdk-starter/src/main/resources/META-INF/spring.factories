@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.yxt.auth.session.sdk.config.AutoConfiguration

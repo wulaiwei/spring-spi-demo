@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: gateway-service
+  profiles:
+    active: dev
+  cloud:
+    gateway:
+      enabled: true
+      routes:
+        - id: seller-service
+          uri: http://localhost:9001
+          predicates:
+            - Path=/api/seller/**
+          filters:
+            - SafeAuth
+
+
+server:
+  port: 38000
+
+auth:
+  redis:
+    host: localhost1
+    port: 6379
+
+signature:
+  redis:
+    host: localhost
+    port: 6378

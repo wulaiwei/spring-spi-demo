@@ -1,0 +1,3 @@
+com\yxt\auth\sdk\core\spi\model\AuthDecision.class
+com\yxt\auth\sdk\core\spi\service\TypedAuthService.class
+com\yxt\auth\sdk\core\spi\service\AuthService.class
